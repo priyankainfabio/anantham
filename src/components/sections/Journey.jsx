@@ -15,7 +15,7 @@ export default function Journey() {
             title: "Strategic Expansion",
             description: "Established SYS Developers to focus on premium residential and commercial developments. Bringing innovation and modern design principles to luxury real estate.",
             logo: partner2,
-            website: "https://sys.fabulousmedia.in/",
+            website: "https://sysdevelopers.com/",
             color: "#B8956A",
             achievements: [
                 "Premium Developments",
