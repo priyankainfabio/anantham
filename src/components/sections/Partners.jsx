@@ -203,7 +203,7 @@ export default function Partners() {
                 phone: "+91 98113 43475",
                 email: "info@sysdevelopers.com"
             },
-            website: "https://sys.fabulousmedia.in/"
+            website: "https://sysdevelopers.com/"
         },
 
     ];
